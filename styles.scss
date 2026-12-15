@@ -80,3 +80,75 @@ h2 {
   border: 1px solid #e6e2dc;
   margin-top: 1.25rem;
 }
+
+// ---------------------------------------------------------------
+// Ficha lateral (foto, cargo, enlaces) — profile-en.html / profile-es.html
+// ---------------------------------------------------------------
+.profile-card {
+  font-size: .9rem;
+  color: #5c636a;
+  .profile-photo {
+    width: 100%;
+    max-width: 200px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin-bottom: 1rem;
+  }
+  .profile-name {
+    font-family: $headings-font-family;
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: $body-color;
+    line-height: 1.25;
+    margin-bottom: .4rem;
+  }
+  .profile-role  { line-height: 1.35; margin-bottom: .5rem; }
+  .profile-place { margin-bottom: .8rem; }
+  .profile-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    li { margin: .25rem 0; }
+    a  { text-decoration: none; }
+    i  { margin-right: .35rem; }
+  }
+}
+
+// Pantallas anchas: ficha fija a la izquierda, contenido a la derecha
+@media (min-width: 992px) {
+  .profile-card {
+    position: fixed;
+    top: 110px;
+    left: max(24px, calc(50vw - 540px));
+    width: 220px;
+  }
+  #quarto-content.page-columns,
+  main.content.page-columns,
+  main.content .page-columns { display: block !important; }
+  main.content {
+    max-width: 720px;
+    margin-left: calc(max(24px, calc(50vw - 540px)) + 290px);
+    margin-right: 24px;
+    padding-top: 1rem;
+  }
+}
+
+// Pantallas angostas (celular): ficha compacta arriba del contenido
+@media (max-width: 991.98px) {
+  .profile-card {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin: 0 0 1.5rem 0;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e6e2dc;
+    .profile-photo { width: 96px; margin: 0; flex-shrink: 0; }
+    .profile-place { margin-bottom: .3rem; }
+    .profile-links li { display: inline-block; margin-right: .8rem; }
+  }
+}
+
+// Sin la plantilla "about", el título de la portada va más discreto
+#title-block-header .title { font-size: 2rem; }

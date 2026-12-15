@@ -3,6 +3,11 @@
 // (ej.: /research.html <-> /es/research.html). Funciona porque las páginas
 // de ambos idiomas tienen el mismo nombre de archivo.
 window.addEventListener("load", function () {
+  // Pone la ficha lateral al comienzo del contenido (en celular queda arriba del texto)
+  var card = document.querySelector(".profile-card");
+  var main = document.querySelector("main.content");
+  if (card && main) main.insertBefore(card, main.firstChild);
+
   var path = window.location.pathname;
   var page = path.split("/").pop();                 // "" en la portada
   var dir  = path.slice(0, path.length - page.length);

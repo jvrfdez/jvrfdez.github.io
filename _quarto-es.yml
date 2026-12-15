@@ -23,3 +23,7 @@ website:
       - href: index.html
         text: "EN"
         aria-label: "View in English"
+
+format:
+  html:
+    include-before-body: profile-es.html
