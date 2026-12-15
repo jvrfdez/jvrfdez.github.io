@@ -2,6 +2,44 @@
 title: "Investigación"
 ---
 
+## En revisión
+
+<!-- Para agregar un trabajo, copia un bloque ::: {.pub} ... ::: -->
+
+::: {.pub}
+[Conceptualización y operacionalización de los giros políticos, giros ideológicos y castigos a los oficialismos en Latinoamérica]{.pub-title}
+
+Con Diego Casas-Ramírez, María Teresa Valeria-Zambrano y Felipe Jaramillo-Marín
+:::
+
+::: {.pub}
+[Unequal Electoral Competition: Campaign Spending and the Incumbency Advantage. Evidence from Chile]{.pub-title}
+
+Con Thomas Villaseca-Arroyo
+:::
+
+::: {.pub}
+[Más allá de la antipolítica: identificación partidaria, compromiso democrático y apoyo a expertos. Evidencia desde Chile]{.pub-title}
+:::
+
+::: {.pub}
+[The use of social media apps, the online presence of legacy media and internet-mediated political efficacy: Evidence from Chile in 2025]{.pub-title}
+
+Con Patricio Navia
+:::
+
+## Trabajos en preparación
+
+::: {.pub}
+[Una misma victoria, respuestas distintas: alienación informativa y polarización afectiva tras elecciones. Evidencia desde Chile en 2025]{.pub-title}
+:::
+
+::: {.pub}
+[AI Disclosure and the Formation of Authenticity and Trust Judgments: The Role of Prior Attitudes]{.pub-title}
+
+Con Patricia Ortíz y Catalina Viveros
+:::
+
 ## Artículos con arbitraje
 
 <!-- Para agregar un artículo, copia un bloque ::: {.pub} ... ::: y pégalo arriba (orden: más reciente primero). -->
@@ -48,26 +86,12 @@ Fernández, J. (2021). *Revista Némesis*, 17, 24–32.
 Fernández, J. (2019). *Revista Politikón*, 2(1), 97–106.
 :::
 
-## Proyectos de investigación
-
-::: {.pub}
-[Efecto de imágenes generadas con IA en las decisiones de consumo]{.pub-title} [IP]{.tag}
-
-[Investigador principal · 2026 · Fondo Concursable del SERNAC]{.pub-meta}
-:::
-
-::: {.pub}
-[Comprobabilidad de promesas comerciales]{.pub-title} [IP]{.tag}
-
-[Investigador principal · 2025 · Fondo Concursable del SERNAC]{.pub-meta}
-:::
-
 ## Ponencias seleccionadas
 
 ::: {.pub}
 [¿Gastar es ganar? Dinero y desigualdades en las campañas municipales chilenas (2024)]{.pub-title}
 
-Con Thomas Villaseca · [XIII Congreso Latinoamericano de Ciencia Política (ALACIP), Buenos Aires, 2026]{.pub-meta}
+Con Thomas Villaseca-Arroyo · [XIII Congreso Latinoamericano de Ciencia Política (ALACIP), Buenos Aires, 2026]{.pub-meta}
 :::
 
 ::: {.pub}

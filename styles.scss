@@ -104,7 +104,8 @@ h2 {
     line-height: 1.25;
     margin-bottom: .4rem;
   }
-  .profile-role  { line-height: 1.35; margin-bottom: .5rem; }
+  .profile-role  { line-height: 1.35; margin-bottom: .6rem; }
+  .profile-degrees { line-height: 1.35; font-size: .85rem; margin-bottom: .6rem; padding-top: .6rem; border-top: 1px solid #e6e2dc; }
   .profile-place { margin-bottom: .8rem; }
   .profile-links {
     list-style: none;
@@ -146,6 +147,7 @@ h2 {
     border-bottom: 1px solid #e6e2dc;
     .profile-photo { width: 96px; margin: 0; flex-shrink: 0; }
     .profile-place { margin-bottom: .3rem; }
+    .profile-degrees { font-size: .8rem; border-top: none; padding-top: 0; margin-bottom: .3rem; }
     .profile-links li { display: inline-block; margin-right: .8rem; }
   }
 }

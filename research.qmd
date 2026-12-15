@@ -2,6 +2,44 @@
 title: "Research"
 ---
 
+## Under review
+
+<!-- Para agregar un trabajo, copia un bloque ::: {.pub} ... ::: -->
+
+::: {.pub}
+[Conceptualización y operacionalización de los giros políticos, giros ideológicos y castigos a los oficialismos en Latinoamérica]{.pub-title}
+
+With Diego Casas-Ramírez, María Teresa Valeria-Zambrano and Felipe Jaramillo-Marín
+:::
+
+::: {.pub}
+[Unequal Electoral Competition: Campaign Spending and the Incumbency Advantage. Evidence from Chile]{.pub-title}
+
+With Thomas Villaseca-Arroyo
+:::
+
+::: {.pub}
+[Más allá de la antipolítica: identificación partidaria, compromiso democrático y apoyo a expertos. Evidencia desde Chile]{.pub-title}
+:::
+
+::: {.pub}
+[The use of social media apps, the online presence of legacy media and internet-mediated political efficacy: Evidence from Chile in 2025]{.pub-title}
+
+With Patricio Navia
+:::
+
+## Work in progress
+
+::: {.pub}
+[Una misma victoria, respuestas distintas: alienación informativa y polarización afectiva tras elecciones. Evidencia desde Chile en 2025]{.pub-title}
+:::
+
+::: {.pub}
+[AI Disclosure and the Formation of Authenticity and Trust Judgments: The Role of Prior Attitudes]{.pub-title}
+
+With Patricia Ortíz and Catalina Viveros
+:::
+
 ## Peer-reviewed articles
 
 <!-- Para agregar un artículo, copia un bloque ::: {.pub} ... ::: y pégalo arriba (orden: más reciente primero). -->
@@ -48,26 +86,12 @@ Fernández, J. (2021). *Revista Némesis*, 17, 24–32.
 Fernández, J. (2019). *Revista Politikón*, 2(1), 97–106.
 :::
 
-## Research projects
-
-::: {.pub}
-[Effects of AI-generated images on consumer decisions]{.pub-title} [PI]{.tag}
-
-[Principal Investigator · 2026 · Funded by SERNAC's competitive research fund]{.pub-meta}
-:::
-
-::: {.pub}
-[Verifiability of commercial claims]{.pub-title} [PI]{.tag}
-
-[Principal Investigator · 2025 · Funded by SERNAC's competitive research fund]{.pub-meta}
-:::
-
 ## Selected conference presentations
 
 ::: {.pub}
 [¿Gastar es ganar? Dinero y desigualdades en las campañas municipales chilenas (2024)]{.pub-title}
 
-With Thomas Villaseca · [XIII Congress of the Latin American Political Science Association (ALACIP), Buenos Aires, 2026]{.pub-meta}
+With Thomas Villaseca-Arroyo · [XIII Congress of the Latin American Political Science Association (ALACIP), Buenos Aires, 2026]{.pub-meta}
 :::
 
 ::: {.pub}
