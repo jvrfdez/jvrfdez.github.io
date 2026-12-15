@@ -1,6 +1,6 @@
 ---
 title: "Javier Fernández-Barrientos"
-subtitle: "Candidato a Doctor en Ciencias Sociales · Ciencia Política"
+subtitle: "Candidato a Doctor · Universidad de Leiden y Universidad Diego Portales"
 image: ../images/profile.svg
 about:
   template: trestles
@@ -9,7 +9,7 @@ about:
   links:
     - icon: envelope
       text: Correo
-      href: mailto:COMPLETAR@correo.cl
+      href: mailto:jvrfernandez3@gmail.com
     - icon: github
       text: GitHub
       href: https://github.com/jvrfdez
@@ -25,9 +25,9 @@ about:
     #   href: https://www.linkedin.com/in/XXXX
 ---
 
-Soy candidato a Doctor en Ciencias Sociales en la Universidad Diego Portales, con financiamiento ANID, y docente en la Facultad de Gobierno de la Universidad de Chile. Soy Magíster en Ciencia Política por la Universidad de Chile.
+Soy candidato a doctor en un programa en cotutela entre la Universidad de Leiden y la Universidad Diego Portales, con financiamiento ANID, e investigador doctoral del Núcleo Milenio para el Estudio de la Política, Opinión Pública y Medios en Chile (MEPOP).
 
-Mi investigación se ubica en la intersección entre **opinión pública**, **comunicación política** y **comportamiento político**. Mi tesis doctoral estudia la desinformación generada por inteligencia artificial: cómo las creencias políticas previas de las personas condicionan que un contenido sintético les resulte creíble, propiedad que teorizo como su *verosimilitud*.
+Mi investigación se ubica en la intersección entre **opinión pública**, **comunicación política** y **comportamiento político**. Actualmente dirijo proyectos aplicados financiados por el SERNAC sobre cómo las imágenes generadas con IA influyen en las decisiones de consumo.
 
 ::: {.grid}
 
@@ -38,17 +38,18 @@ Mi investigación se ubica en la intersección entre **opinión pública**, **co
 - Comunicación política
 - Comportamiento político
 - Inteligencia artificial y desinformación
+- Teoría política
 :::
 
 ::: {.g-col-12 .g-col-md-6}
 ### Formación
 
-- **Doctorado en Ciencias Sociales** (en curso)\
-  Universidad Diego Portales
-- **Magíster en Ciencia Política**\
-  Universidad de Chile
-- **[COMPLETAR: título de pregrado]**\
-  [Institución]
+- **Doctorado en cotutela, doble titulación** (en curso)\
+  Universidad de Leiden (Ciencia Política) y Universidad Diego Portales (Ciencias Sociales) · 2025–
+- **Magíster en Ciencia Política**, distinción máxima\
+  Universidad de Chile · 2023
+- **Periodismo, Licenciatura en Comunicación Social**\
+  Universidad de Santiago de Chile · 2020
 :::
 
 :::

@@ -2,49 +2,86 @@
 title: "Investigación"
 ---
 
-## Tesis doctoral
+## Artículos con arbitraje
+
+<!-- Para agregar un artículo, copia un bloque ::: {.pub} ... ::: y pégalo arriba (orden: más reciente primero). -->
 
 ::: {.pub}
-[COMPLETAR: Título de la tesis]{.pub-title}
+[La Opinión Pública como jugador con veto informal]{.pub-title}
 
-[Doctorado en Ciencias Sociales, Universidad Diego Portales · Financiamiento ANID]{.pub-meta}
-:::
-
-¿Cuándo resulta creíble un contenido político generado por IA? Mi tesis sostiene que la respuesta está menos en el contenido que en quien lo recibe: las creencias políticas previas moderan cuán plausible parece un contenido sintético. Está organizada como un compendio de tres artículos:
-
-1. **Un experimento de encuesta** que evalúa cómo las creencias previas moderan la verosimilitud percibida de contenidos generados por IA.
-2. **Un artículo teórico** que desarrolla el concepto de verosimilitud y lo distingue de la credibilidad y la autenticidad.
-3. **Un artículo metodológico** que operacionaliza la verosimilitud como un constructo medible.
-
-## Publicaciones
-
-<!-- Copia este bloque para cada artículo publicado. -->
-::: {.pub}
-[COMPLETAR: Título del artículo]{.pub-title}
-
-Fernández-Barrientos, J. (Año). *Nombre de la revista*, Vol(N°), pp. [DOI](https://doi.org/XXXX) · [PDF](../files/XXXX.pdf)
-:::
-
-## Trabajo en curso
-
-::: {.pub}
-[Partidos Mediales]{.pub-title} [documento de trabajo]{.tag}
-
-Con [COMPLETAR: coautor/a]
-
-Artículo conceptual que sostiene que ciertos partidos constituyen una forma organizativa distinta, que internaliza la lógica comunicacional de las plataformas digitales y que es analíticamente separable del populismo. Entre los casos están el Partido de la Gente (Chile) y Se Acabó La Fiesta (España).
-:::
-
-## Ponencias
-
-::: {.pub}
-[COMPLETAR: Título — desinformación generada por IA y formación de preferencias políticas]{.pub-title}
-
-[XIII Congreso de la Asociación Latinoamericana de Ciencia Política (ALACIP) · [COMPLETAR: ciudad, año]]{.pub-meta}
+Fernández, J., & Campillay, V. (2024). *Clivaje. Estudios y testimonios del conflicto y el cambio social*, 12, E-46988. [DOI](https://doi.org/10.1344/CLIVATGE2024.12.5)
 :::
 
 ::: {.pub}
-[COMPLETAR: Título — dinero y desigualdad en las campañas municipales chilenas de 2024]{.pub-title}
+[Conflicto o consenso: La discusión en torno a la Razón Pública y sus límites]{.pub-title}
 
-Con [COMPLETAR: coautores] · [XIII Congreso de la Asociación Latinoamericana de Ciencia Política (ALACIP) · [COMPLETAR: ciudad, año]]{.pub-meta}
+Fernández, J. (2023). *Instituto de Estudios Sociales, Política y Cultura*, 13, 33–54.
 :::
+
+::: {.pub}
+[Guerra y Leviatán: lectura crítica de un paradigma hobbesiano desde la teoría contemporánea]{.pub-title}
+
+Fernández, J. (2023). *Revista Pares - Ciencias Sociales*, 3(1), 47–63.
+:::
+
+::: {.pub}
+[Lógicas de justicia y emancipación: una lectura de Nancy Fraser]{.pub-title}
+
+Fernández, J. (2021). *Puriq*, 3(4), 840–852. [DOI](https://doi.org/10.37073/puriq.3.4.241)
+:::
+
+::: {.pub}
+[Lógica relacional del Estado: revisitando el aporte teórico de Nicos Poulantzas en *Estado, Poder y Socialismo*]{.pub-title}
+
+Fernández, J. (2021). *Journal de Ciencias Sociales*, 9(17), 160–164. [DOI](https://doi.org/10.18682/jcs.vi17.5036)
+:::
+
+::: {.pub}
+[Conflicto y libertad: Hanna Arendt y el fundamento de la Política]{.pub-title}
+
+Fernández, J. (2021). *Revista Némesis*, 17, 24–32.
+:::
+
+::: {.pub}
+[La disputa de la Opinión Pública como política radical]{.pub-title}
+
+Fernández, J. (2019). *Revista Politikón*, 2(1), 97–106.
+:::
+
+## Proyectos de investigación
+
+::: {.pub}
+[Efecto de imágenes generadas con IA en las decisiones de consumo]{.pub-title} [IP]{.tag}
+
+[Investigador principal · 2026 · Fondo Concursable del SERNAC]{.pub-meta}
+:::
+
+::: {.pub}
+[Comprobabilidad de promesas comerciales]{.pub-title} [IP]{.tag}
+
+[Investigador principal · 2025 · Fondo Concursable del SERNAC]{.pub-meta}
+:::
+
+## Ponencias seleccionadas
+
+::: {.pub}
+[¿Gastar es ganar? Dinero y desigualdades en las campañas municipales chilenas (2024)]{.pub-title}
+
+Con Thomas Villaseca · [XIII Congreso Latinoamericano de Ciencia Política (ALACIP), Buenos Aires, 2026]{.pub-meta}
+:::
+
+::: {.pub}
+[Panel cerrado, simposio "Democracia y comportamiento político en tiempos de inteligencia artificial y conservadurismo"]{.pub-title}
+
+[XIII Congreso Latinoamericano de Ciencia Política (ALACIP), Buenos Aires, 2026]{.pub-meta}
+:::
+
+::: {.pub}
+[Desinformación y Democracia en la Era Digital: Desafíos y posibilidades en la Opinión Pública y la Inteligencia Artificial]{.pub-title}
+
+[Simposio "Formas de crisis en la actualidad", Universidad Adolfo Ibáñez, 2024]{.pub-meta}
+:::
+
+## Revisión de pares
+
+*Forum. Revista Departamento de Ciencia Política* (Universidad Nacional de Colombia, 2026) · *Revista de Ciencias Sociales Ambos Mundos* (Universidad de Alicante, 2025) · *Clivaje* (Universitat de Barcelona, 2024) · *Universitas Philosophica* (Pontificia Universidad Javeriana, 2024)

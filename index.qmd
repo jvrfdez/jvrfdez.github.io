@@ -1,6 +1,6 @@
 ---
 title: "Javier Fernández-Barrientos"
-subtitle: "PhD Candidate in Social Sciences · Political Science"
+subtitle: "PhD Candidate · Leiden University & Universidad Diego Portales"
 image: images/profile.svg
 about:
   template: trestles
@@ -9,7 +9,7 @@ about:
   links:
     - icon: envelope
       text: Email
-      href: mailto:COMPLETAR@correo.cl
+      href: mailto:jvrfernandez3@gmail.com
     - icon: github
       text: GitHub
       href: https://github.com/jvrfdez
@@ -25,9 +25,9 @@ about:
     #   href: https://www.linkedin.com/in/XXXX
 ---
 
-I am a PhD researcher at Universiteit Leiden (Leiden, Netherlands) and Universidad Diego Portales (Santiago, Chile), with funding from ANID, and I teach at the School of Government of the Universidad de Chile. I hold an MA in Political Science from the Universidad de Chile.
+I am a PhD candidate in a joint doctorate (cotutelle) between Leiden University and Universidad Diego Portales, funded by ANID, and a doctoral researcher at the Millennium Nucleus for the Study of Politics, Public Opinion and Media in Chile (MEPOP).
 
-My research sits at the intersection of **public opinion**, **political communication** and **political behavior**. My dissertation studies AI-generated disinformation: how citizens' prior political beliefs shape whether synthetic content seems believable to them, a property I theorize as its *verisimilitude*.
+My research sits at the intersection of **public opinion**, **political communication** and **political behavior**. I currently lead applied research, funded by Chile's consumer protection agency (SERNAC), on how AI-generated images influence consumer decisions.
 
 ::: {.grid}
 
@@ -38,17 +38,18 @@ My research sits at the intersection of **public opinion**, **political communic
 - Political communication
 - Political behavior
 - AI and disinformation
+- Political theory
 :::
 
 ::: {.g-col-12 .g-col-md-6}
 ### Education
 
-- **PhD in Social Sciences** (in progress)\
-  Universidad Diego Portales
-- **MA in Political Science**\
-  Universidad de Chile
-- **[COMPLETAR: undergraduate degree]**\
-  [Institution]
+- **Joint PhD, double degree** (in progress)\
+  Leiden University (Political Science) & Universidad Diego Portales (Social Sciences) · 2025–
+- **MA in Political Science**, highest distinction\
+  Universidad de Chile · 2023
+- **BA in Social Communication (Journalism)**\
+  Universidad de Santiago de Chile · 2020
 :::
 
 :::

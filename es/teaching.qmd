@@ -2,16 +2,19 @@
 title: "Docencia"
 ---
 
-## Universidad de Chile · Facultad de Gobierno
+## Universidad de Chile
 
-<!-- Una línea por curso. Puedes agregar link al programa en files/. -->
-- **[COMPLETAR: Nombre del curso]** (pregrado) · [COMPLETAR: años]
-- **[COMPLETAR: Nombre del curso]** (pregrado) · [COMPLETAR: años]
+- **Comunicación estratégica y marketing político** · Facultad de Gobierno · 2023–
+- **Comunicación Política** · Escuela de Verano · 2023–2025
 
 ## Universidad Diego Portales
 
-- **Voto, Política e Inteligencia Artificial** · [COMPLETAR: año]
+- **IA y comportamiento político** · Curso-práctica electiva, Facultad de Ciencias Sociales y Humanidades · 2026
 
-## Guía de tesis
+## IPLACEX
 
-- Tesis de pregrado en Sociología (UDP) sobre cómo jóvenes interpretan el discurso de influencers políticos · [COMPLETAR: año]
+- **Comunicación y Liderazgo** · Escuela de Administración Pública · 2026–
+
+## Dirección de tesis
+
+- Martin Piña y Karen Avendaño · Tesis de pregrado en Sociología, Universidad Diego Portales · en curso

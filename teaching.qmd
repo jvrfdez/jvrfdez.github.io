@@ -2,16 +2,19 @@
 title: "Teaching"
 ---
 
-## Universidad de Chile · School of Government
+## Universidad de Chile
 
-<!-- Una línea por curso. Puedes agregar link al programa en files/. -->
-- **[COMPLETAR: Course name]** (undergraduate) · [COMPLETAR: years]
-- **[COMPLETAR: Course name]** (undergraduate) · [COMPLETAR: years]
+- **Strategic Communication and Political Marketing** (*Comunicación estratégica y marketing político*) · School of Government · 2023–
+- **Political Communication** (*Comunicación Política*) · Summer School · 2023–2025
 
 ## Universidad Diego Portales
 
-- **Voto, Política e Inteligencia Artificial** (*Voting, Politics and Artificial Intelligence*) · [COMPLETAR: year]
+- **AI and Political Behavior** (*IA y comportamiento político*) · Elective practicum course, Faculty of Social Sciences and Humanities · 2026
 
-## Thesis advising
+## IPLACEX
 
-- Undergraduate thesis in Sociology (UDP) on how young people interpret the discourse of political influencers · [COMPLETAR: year]
+- **Communication and Leadership** (*Comunicación y Liderazgo*) · School of Public Administration · 2026–
+
+## Thesis supervision
+
+- Martin Piña and Karen Avendaño · Undergraduate thesis in Sociology, Universidad Diego Portales · in progress
