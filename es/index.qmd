@@ -3,6 +3,6 @@ title: "Sobre mí"
 pagetitle: "Javier Fernández-Barrientos"
 ---
 
-Soy investigador doctoral en cotutela entre la Universidad de Leiden y la Universidad Diego Portales, con financiamiento ANID, e investigador adjunto del Núcleo Milenio para el Estudio de la Política, Opinión Pública y Medios en Chile (MEPOP).
+Soy investigador doctoral en ciencia política, en cotutela entre la Universidad de Leiden y la Universidad Diego Portales, con financiamiento ANID, e investigador adjunto del Núcleo Milenio para el Estudio de la Política, Opinión Pública y Medios en Chile (MEPOP).
 
 Mi agenda de investigación se sitúa en el campo de la opinión pública, el comportamiento político-electoral, la comunicación política y la teoría política, con especial interés en problemas vinculados a la democracia, la representación política y la formación de creencias en contextos contemporáneos. Actualmente estudio cómo las personas procesan y evalúan la información política en entornos digitales, incluida la generada por inteligencia artificial. Trabajo principalmente con encuestas y diseños experimentales, con foco en Chile y América Latina.
