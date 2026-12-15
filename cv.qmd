@@ -4,7 +4,7 @@ title: "Curriculum Vitae"
 
 <!-- Reemplaza files/cv.pdf por tu CV (mismo nombre de archivo). -->
 
-[Download CV (PDF)](files/cv.pdf){.btn-cv}
+[Download CV (PDF)](files/CV2027_EN.pdf){.btn-cv}
 
 <object class="cv-embed" data="files/cv.pdf" type="application/pdf">
   <p>Your browser cannot display the PDF. <a href="files/cv.pdf">Download it here</a>.</p>
