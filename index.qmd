@@ -25,7 +25,7 @@ about:
     #   href: https://www.linkedin.com/in/XXXX
 ---
 
-I am a PhD candidate in Social Sciences at Universidad Diego Portales (Santiago, Chile), with funding from ANID, and I teach at the School of Government of the Universidad de Chile. I hold an MA in Political Science from the Universidad de Chile.
+I am a PhD researcher at Universiteit Leiden (Leiden, Netherlands) and Universidad Diego Portales (Santiago, Chile), with funding from ANID, and I teach at the School of Government of the Universidad de Chile. I hold an MA in Political Science from the Universidad de Chile.
 
 My research sits at the intersection of **public opinion**, **political communication** and **political behavior**. My dissertation studies AI-generated disinformation: how citizens' prior political beliefs shape whether synthetic content seems believable to them, a property I theorize as its *verisimilitude*.
 
