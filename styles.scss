@@ -1,0 +1,82 @@
+/*-- scss:defaults --*/
+// Colores y tipografía del sitio. Cambia aquí para ajustar el look.
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap');
+
+$primary:            #7a1f2b;   // granate (links, acentos)
+$body-color:         #22262a;
+$body-bg:            #fdfcfa;
+$navbar-bg:          #fdfcfa;
+$navbar-fg:          #22262a;
+$navbar-hl:          #7a1f2b;
+$footer-bg:          #fdfcfa;
+$link-color:         $primary;
+
+$font-family-sans-serif: "Source Sans 3", system-ui, sans-serif;
+$headings-font-family:   "Source Serif 4", Georgia, serif;
+$headings-font-weight:   600;
+$font-size-root:         18px;
+
+/*-- scss:rules --*/
+.navbar {
+  border-bottom: 1px solid #e6e2dc;
+}
+.navbar-brand .navbar-title {
+  font-family: $headings-font-family;
+  font-weight: 600;
+}
+.nav-link { font-weight: 600; }
+
+main.content { max-width: 760px; }
+
+h2 {
+  margin-top: 2.2rem;
+  padding-bottom: .3rem;
+  border-bottom: 1px solid #e6e2dc;
+  font-size: 1.45rem;
+}
+
+// Entradas de publicaciones / ponencias
+.pub {
+  margin: 0 0 1.25rem 0;
+  p { margin-bottom: .2rem; }
+  .pub-title { font-weight: 600; }
+  .pub-meta  { color: #5c636a; font-size: .92em; }
+}
+
+.tag {
+  display: inline-block;
+  font-size: .72em;
+  font-weight: 600;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  color: $primary;
+  border: 1px solid rgba($primary, .35);
+  border-radius: 3px;
+  padding: 0 .4em;
+  margin-left: .35em;
+  vertical-align: middle;
+}
+
+// Página "About" (plantilla trestles)
+.quarto-about-trestles .about-entity .about-image {
+  border-radius: 50%;
+}
+.about-links .about-link {
+  border-color: #d9d4cc !important;
+}
+
+// Botón de descarga del CV
+.btn-cv {
+  background: $primary;
+  color: #fff !important;
+  border-radius: 4px;
+  padding: .45rem 1rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+.cv-embed {
+  width: 100%;
+  height: 80vh;
+  border: 1px solid #e6e2dc;
+  margin-top: 1.25rem;
+}

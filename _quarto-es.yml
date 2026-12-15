@@ -1,0 +1,25 @@
+# Versión en español (carpeta es/)
+project:
+  render:
+    - es/index.qmd
+    - es/research.qmd
+    - es/teaching.qmd
+    - es/cv.qmd
+
+lang: es-CL
+
+website:
+  navbar:
+    left:
+      - href: es/index.qmd
+        text: Inicio
+      - href: es/research.qmd
+        text: Investigación
+      - href: es/teaching.qmd
+        text: Docencia
+      - href: es/cv.qmd
+        text: CV
+    right:
+      - href: index.html
+        text: "EN"
+        aria-label: "View in English"

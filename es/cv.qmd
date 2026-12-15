@@ -1,0 +1,11 @@
+---
+title: "Currículum"
+---
+
+<!-- Reemplaza files/cv.pdf (en la carpeta principal) por tu CV, con el mismo nombre. -->
+
+[Descargar CV (PDF)](../files/cv.pdf){.btn-cv}
+
+<object class="cv-embed" data="../files/cv.pdf" type="application/pdf">
+  <p>Tu navegador no puede mostrar el PDF. <a href="../files/cv.pdf">Descárgalo aquí</a>.</p>
+</object>

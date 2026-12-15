@@ -1,0 +1,50 @@
+---
+title: "Research"
+---
+
+## Dissertation
+
+::: {.pub}
+[COMPLETAR: Dissertation title]{.pub-title}
+
+[PhD in Social Sciences, Universidad Diego Portales · Funded by ANID]{.pub-meta}
+:::
+
+When does AI-generated political content seem believable? My dissertation argues that the answer lies less in the content itself than in the receiver: prior political beliefs moderate how plausible synthetic content appears. It is structured as a compendium of three articles:
+
+1. **A survey experiment** testing how prior beliefs moderate the perceived verisimilitude of AI-generated content.
+2. **A theoretical article** developing the concept of verisimilitude and distinguishing it from credibility and authenticity.
+3. **A methodological article** operationalizing verisimilitude as a measurable construct.
+
+## Publications
+
+<!-- Copia este bloque para cada artículo publicado. -->
+::: {.pub}
+[COMPLETAR: Article title]{.pub-title}
+
+Fernández-Barrientos, J. (Year). *Journal name*, Vol(No), pp. [DOI](https://doi.org/XXXX) · [PDF](files/XXXX.pdf)
+:::
+
+## Work in progress
+
+::: {.pub}
+[Medial Parties]{.pub-title} [working paper]{.tag}
+
+With [COMPLETAR: co-author]
+
+A conceptual paper arguing that some parties constitute a distinct organizational form, one that internalizes the communicative logic of digital platforms, analytically separable from populism. Cases include Partido de la Gente (Chile) and Se Acabó La Fiesta (Spain).
+:::
+
+## Conference presentations
+
+::: {.pub}
+[COMPLETAR: Title — AI-generated disinformation and political preference formation]{.pub-title}
+
+[XIII Congress of the Latin American Political Science Association (ALACIP) · [COMPLETAR: city, year]]{.pub-meta}
+:::
+
+::: {.pub}
+[COMPLETAR: Title — Money and inequality in the 2024 Chilean municipal campaigns]{.pub-title}
+
+With [COMPLETAR: co-authors] · [XIII Congress of the Latin American Political Science Association (ALACIP) · [COMPLETAR: city, year]]{.pub-meta}
+:::

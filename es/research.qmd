@@ -1,0 +1,50 @@
+---
+title: "Investigación"
+---
+
+## Tesis doctoral
+
+::: {.pub}
+[COMPLETAR: Título de la tesis]{.pub-title}
+
+[Doctorado en Ciencias Sociales, Universidad Diego Portales · Financiamiento ANID]{.pub-meta}
+:::
+
+¿Cuándo resulta creíble un contenido político generado por IA? Mi tesis sostiene que la respuesta está menos en el contenido que en quien lo recibe: las creencias políticas previas moderan cuán plausible parece un contenido sintético. Está organizada como un compendio de tres artículos:
+
+1. **Un experimento de encuesta** que evalúa cómo las creencias previas moderan la verosimilitud percibida de contenidos generados por IA.
+2. **Un artículo teórico** que desarrolla el concepto de verosimilitud y lo distingue de la credibilidad y la autenticidad.
+3. **Un artículo metodológico** que operacionaliza la verosimilitud como un constructo medible.
+
+## Publicaciones
+
+<!-- Copia este bloque para cada artículo publicado. -->
+::: {.pub}
+[COMPLETAR: Título del artículo]{.pub-title}
+
+Fernández-Barrientos, J. (Año). *Nombre de la revista*, Vol(N°), pp. [DOI](https://doi.org/XXXX) · [PDF](../files/XXXX.pdf)
+:::
+
+## Trabajo en curso
+
+::: {.pub}
+[Partidos Mediales]{.pub-title} [documento de trabajo]{.tag}
+
+Con [COMPLETAR: coautor/a]
+
+Artículo conceptual que sostiene que ciertos partidos constituyen una forma organizativa distinta, que internaliza la lógica comunicacional de las plataformas digitales y que es analíticamente separable del populismo. Entre los casos están el Partido de la Gente (Chile) y Se Acabó La Fiesta (España).
+:::
+
+## Ponencias
+
+::: {.pub}
+[COMPLETAR: Título — desinformación generada por IA y formación de preferencias políticas]{.pub-title}
+
+[XIII Congreso de la Asociación Latinoamericana de Ciencia Política (ALACIP) · [COMPLETAR: ciudad, año]]{.pub-meta}
+:::
+
+::: {.pub}
+[COMPLETAR: Título — dinero y desigualdad en las campañas municipales chilenas de 2024]{.pub-title}
+
+Con [COMPLETAR: coautores] · [XIII Congreso de la Asociación Latinoamericana de Ciencia Política (ALACIP) · [COMPLETAR: ciudad, año]]{.pub-meta}
+:::

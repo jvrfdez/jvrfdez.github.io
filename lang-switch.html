@@ -1,0 +1,23 @@
+<script>
+// Botón EN/ES: lleva a la MISMA página en el otro idioma
+// (ej.: /research.html <-> /es/research.html). Funciona porque las páginas
+// de ambos idiomas tienen el mismo nombre de archivo.
+window.addEventListener("load", function () {
+  var path = window.location.pathname;
+  var page = path.split("/").pop();                 // "" en la portada
+  var dir  = path.slice(0, path.length - page.length);
+  var enEspanol = /\/es\/$/.test(dir);
+
+  document.querySelectorAll("a.nav-link").forEach(function (a) {
+    var t = a.textContent.trim();
+    if (t === "ES" && !enEspanol) a.setAttribute("href", dir + "es/" + page);
+    if (t === "EN" && enEspanol)  a.setAttribute("href", dir.slice(0, -3) + page);
+  });
+
+  // En español, el nombre del sitio lleva a la portada en español
+  if (enEspanol) {
+    var brand = document.querySelector("a.navbar-brand");
+    if (brand) brand.setAttribute("href", dir);
+  }
+});
+</script>

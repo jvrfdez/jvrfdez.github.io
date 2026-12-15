@@ -1,0 +1,54 @@
+---
+title: "Javier Fernández-Barrientos"
+subtitle: "Candidato a Doctor en Ciencias Sociales · Ciencia Política"
+image: ../images/profile.svg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: envelope
+      text: Correo
+      href: mailto:COMPLETAR@correo.cl
+    - icon: github
+      text: GitHub
+      href: https://github.com/jvrfdez
+    # Descomenta (quita el #) cuando tengas los enlaces:
+    # - icon: mortarboard
+    #   text: Google Scholar
+    #   href: https://scholar.google.com/citations?user=XXXX
+    # - icon: person-badge
+    #   text: ORCID
+    #   href: https://orcid.org/0000-0000-0000-0000
+    # - icon: linkedin
+    #   text: LinkedIn
+    #   href: https://www.linkedin.com/in/XXXX
+---
+
+Soy candidato a Doctor en Ciencias Sociales en la Universidad Diego Portales, con financiamiento ANID, y docente en la Facultad de Gobierno de la Universidad de Chile. Soy Magíster en Ciencia Política por la Universidad de Chile.
+
+Mi investigación se ubica en la intersección entre **opinión pública**, **comunicación política** y **comportamiento político**. Mi tesis doctoral estudia la desinformación generada por inteligencia artificial: cómo las creencias políticas previas de las personas condicionan que un contenido sintético les resulte creíble, propiedad que teorizo como su *verosimilitud*.
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+### Intereses
+
+- Opinión pública
+- Comunicación política
+- Comportamiento político
+- Inteligencia artificial y desinformación
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Formación
+
+- **Doctorado en Ciencias Sociales** (en curso)\
+  Universidad Diego Portales
+- **Magíster en Ciencia Política**\
+  Universidad de Chile
+- **[COMPLETAR: título de pregrado]**\
+  [Institución]
+:::
+
+:::

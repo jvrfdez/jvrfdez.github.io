@@ -1,0 +1,28 @@
+# ---------------------------------------------------------------
+# Configuración común a las dos versiones del sitio (EN y ES).
+# Lo específico de cada idioma está en _quarto-en.yml y _quarto-es.yml
+# ---------------------------------------------------------------
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - files/
+    - images/
+
+profile:
+  default: en
+
+website:
+  title: "Javier Fernández-Barrientos"
+  favicon: images/favicon.svg
+  page-navigation: false
+  page-footer:
+    center: "© 2026 Javier Fernández-Barrientos · Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    toc: false
+    smooth-scroll: true
+    include-after-body: lang-switch.html

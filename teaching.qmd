@@ -1,0 +1,17 @@
+---
+title: "Teaching"
+---
+
+## Universidad de Chile · School of Government
+
+<!-- Una línea por curso. Puedes agregar link al programa en files/. -->
+- **[COMPLETAR: Course name]** (undergraduate) · [COMPLETAR: years]
+- **[COMPLETAR: Course name]** (undergraduate) · [COMPLETAR: years]
+
+## Universidad Diego Portales
+
+- **Voto, Política e Inteligencia Artificial** (*Voting, Politics and Artificial Intelligence*) · [COMPLETAR: year]
+
+## Thesis advising
+
+- Undergraduate thesis in Sociology (UDP) on how young people interpret the discourse of political influencers · [COMPLETAR: year]

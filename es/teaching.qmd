@@ -1,0 +1,17 @@
+---
+title: "Docencia"
+---
+
+## Universidad de Chile · Facultad de Gobierno
+
+<!-- Una línea por curso. Puedes agregar link al programa en files/. -->
+- **[COMPLETAR: Nombre del curso]** (pregrado) · [COMPLETAR: años]
+- **[COMPLETAR: Nombre del curso]** (pregrado) · [COMPLETAR: años]
+
+## Universidad Diego Portales
+
+- **Voto, Política e Inteligencia Artificial** · [COMPLETAR: año]
+
+## Guía de tesis
+
+- Tesis de pregrado en Sociología (UDP) sobre cómo jóvenes interpretan el discurso de influencers políticos · [COMPLETAR: año]
